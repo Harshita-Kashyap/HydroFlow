@@ -116,11 +116,11 @@ void main() {
       expect(p.takenToday, 0);
       expect(p.nextDose!.medicine.name, 'Iron');
 
-      p.toggleDose(iron!.id, '08:00');
+      await p.toggleDose(iron!.id, '08:00');
       expect(p.takenToday, 1);
       expect(p.nextDose!.medicine.name, 'Zinc');
 
-      p.toggleDose(iron.id, '08:00'); // un-tick
+      await p.toggleDose(iron.id, '08:00'); // un-tick
       expect(p.takenToday, 0);
       expect(p.nextDose!.medicine.name, 'Iron');
     });
@@ -128,14 +128,14 @@ void main() {
     test('nextDose is null once everything is taken', () async {
       final p = make();
       final iron = await p.add(name: 'Iron', times: ['08:00']);
-      p.toggleDose(iron!.id, '08:00');
+      await p.toggleDose(iron!.id, '08:00');
       expect(p.nextDose, isNull);
     });
 
     test('ticks are kept across a restart, and reset on a new day', () async {
       var p = make();
       final iron = await p.add(name: 'Iron', times: ['08:00']);
-      p.toggleDose(iron!.id, '08:00');
+      await p.toggleDose(iron!.id, '08:00');
 
       p = make();
       expect(p.takenToday, 1);
@@ -148,8 +148,8 @@ void main() {
     test('ticking an unknown dose does nothing', () async {
       final p = make();
       final iron = await p.add(name: 'Iron', times: ['08:00']);
-      p.toggleDose(999, '08:00');
-      p.toggleDose(iron!.id, '23:59');
+      await p.toggleDose(999, '08:00');
+      await p.toggleDose(iron!.id, '23:59');
       expect(p.takenToday, 0);
     });
   });
@@ -158,7 +158,7 @@ void main() {
     test('changing times reschedules and drops ticks for removed times', () async {
       final p = make();
       final m = await p.add(name: 'Iron', times: ['08:00', '20:00']);
-      p.toggleDose(m!.id, '20:00');
+      await p.toggleDose(m!.id, '20:00');
       expect(p.takenToday, 1);
 
       scheduled.clear();
@@ -181,7 +181,7 @@ void main() {
     test('remove deletes the medicine, its ticks and its reminders', () async {
       final p = make();
       final m = await p.add(name: 'Iron', times: ['08:00']);
-      p.toggleDose(m!.id, '08:00');
+      await p.toggleDose(m!.id, '08:00');
 
       await p.remove(m.id);
 

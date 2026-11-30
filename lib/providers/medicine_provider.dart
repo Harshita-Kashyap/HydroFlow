@@ -36,7 +36,7 @@ class MedicineProvider extends ChangeNotifier {
 
   List<Medicine> _medicines = [];
 
-  /// day key -> {"<medicineId>@<HH:mm>"}
+  /// Maps a day key to a set of entries shaped like `medicineId@HH:mm`.
   Map<String, Set<String>> _taken = {};
   int _nextId = 1;
 
@@ -80,11 +80,16 @@ class MedicineProvider extends ChangeNotifier {
     }
   }
 
-  void _save() {
-    _box.put('medicines', _medicines.map((m) => m.toMap()).toList());
-    _box.put('nextId', _nextId);
-    _box.put('taken', {
-      for (final e in _taken.entries) e.key: e.value.toList(),
+  /// Writes everything in a single awaited batch. Awaiting matters: callers
+  /// (and tests) must not close the box while a write is still in flight.
+  Future<void> _save() async {
+    if (!_box.isOpen) return;
+    await _box.putAll({
+      'medicines': _medicines.map((m) => m.toMap()).toList(),
+      'nextId': _nextId,
+      'taken': {
+        for (final e in _taken.entries) e.key: e.value.toList(),
+      },
     });
   }
 
@@ -109,8 +114,8 @@ class MedicineProvider extends ChangeNotifier {
     );
 
     _medicines = [..._medicines, medicine];
-    _save();
     notifyListeners();
+    await _save();
 
     await _scheduler?.call(medicine);
     return medicine;
@@ -131,8 +136,8 @@ class MedicineProvider extends ChangeNotifier {
 
     // Doses that no longer exist cannot stay ticked.
     _dropOrphanTaken();
-    _save();
     notifyListeners();
+    await _save();
 
     await _scheduler?.call(_medicines[index]);
   }
@@ -142,8 +147,8 @@ class MedicineProvider extends ChangeNotifier {
     for (final set in _taken.values) {
       set.removeWhere((entry) => entry.startsWith('$id@'));
     }
-    _save();
     notifyListeners();
+    await _save();
 
     await _canceller?.call(id);
   }
@@ -186,8 +191,8 @@ class MedicineProvider extends ChangeNotifier {
     await cancelAllReminders();
     _medicines = [];
     _taken = {};
-    _save();
     notifyListeners();
+    await _save();
   }
 
   // ------------------------------------------------------------------ checklist
@@ -211,7 +216,9 @@ class MedicineProvider extends ChangeNotifier {
       final byTime = a.minutes.compareTo(b.minutes);
       return byTime != 0
           ? byTime
-          : a.medicine.name.toLowerCase().compareTo(b.medicine.name.toLowerCase());
+          : a.medicine.name
+              .toLowerCase()
+              .compareTo(b.medicine.name.toLowerCase());
     });
     return items;
   }
@@ -229,7 +236,7 @@ class MedicineProvider extends ChangeNotifier {
   }
 
   /// Ticks or un-ticks today's dose.
-  void toggleDose(int medicineId, String time) {
+  Future<void> toggleDose(int medicineId, String time) async {
     final today = dayKey(_now());
     final medicine = byId(medicineId);
     if (medicine == null || !medicine.times.contains(time)) return;
@@ -238,7 +245,7 @@ class MedicineProvider extends ChangeNotifier {
     final set = _taken.putIfAbsent(today, () => <String>{});
     if (!set.remove(entry)) set.add(entry);
 
-    _save();
     notifyListeners();
+    await _save();
   }
 }

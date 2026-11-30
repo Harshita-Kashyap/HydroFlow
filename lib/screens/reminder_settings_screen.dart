@@ -522,10 +522,10 @@ class _ReminderSettingsScreenState extends State<ReminderSettingsScreen> {
                   ],
                 ),
               ),
-              Radio<bool>(
-                value: true,
+              RadioGroup<bool>(
                 groupValue: selected,
                 onChanged: (_) => onTap(),
+                child: const Radio<bool>(value: true),
               ),
             ],
           ),

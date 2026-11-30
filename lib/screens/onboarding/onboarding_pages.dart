@@ -32,7 +32,7 @@ class OnbPage extends StatelessWidget {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          if (header != null) header!,
+          ?header,
           FadeSlideIn(
             child: Text(
               title,

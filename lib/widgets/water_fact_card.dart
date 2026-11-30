@@ -15,7 +15,6 @@ class WaterFactCard extends StatefulWidget {
 class _WaterFactCardState extends State<WaterFactCard>
     with SingleTickerProviderStateMixin {
   late AnimationController _slideCtrl;
-  late Animation<Offset> _slideAnim;
 
   int _factIndex = 0;
   bool _dismissed = false;
@@ -33,11 +32,7 @@ class _WaterFactCardState extends State<WaterFactCard>
       vsync: this,
       duration: const Duration(milliseconds: 320),
     );
-    _slideAnim = Tween<Offset>(
-      begin: Offset.zero,
-      end: const Offset(0, 0),
-    ).animate(CurvedAnimation(parent: _slideCtrl, curve: Curves.easeOut));
-
+    
     _load();
   }
 
@@ -74,6 +69,7 @@ class _WaterFactCardState extends State<WaterFactCard>
 
   void _nextFact() async {
     await _slideCtrl.forward();
+    if (!mounted) return;
     setState(() {
       _factIndex = (_factIndex + 1) % WaterFacts.count;
       _box.put(_factIndexKey, _factIndex);
@@ -144,7 +140,7 @@ class _FactCardContent extends StatelessWidget {
         borderRadius: BorderRadius.circular(24),
         border: Border.all(
           color: isDark
-              ? const Color(0xFF2A4A6E).withOpacity(0.6)
+              ? const Color(0xFF2A4A6E).withValues(alpha: 0.6)
               : const Color(0xFFBDD9FD),
         ),
       ),
@@ -161,8 +157,8 @@ class _FactCardContent extends StatelessWidget {
                 style: TextStyle(
                   fontSize: 80,
                   color: isDark
-                      ? Colors.white.withOpacity(0.04)
-                      : const Color(0xFF2F80ED).withOpacity(0.06),
+                      ? Colors.white.withValues(alpha:0.04)
+                      : const Color(0xFF2F80ED).withValues(alpha:0.06),
                 ),
               ),
             ),
@@ -179,7 +175,7 @@ class _FactCardContent extends StatelessWidget {
                         padding: const EdgeInsets.symmetric(
                             horizontal: 10, vertical: 4),
                         decoration: BoxDecoration(
-                          color: const Color(0xFF2F80ED).withOpacity(0.15),
+                          color: const Color(0xFF2F80ED).withValues(alpha:0.15),
                           borderRadius: BorderRadius.circular(10),
                         ),
                         child: Row(
@@ -208,7 +204,7 @@ class _FactCardContent extends StatelessWidget {
                         decoration: BoxDecoration(
                           color: isDark
                               ? const Color(0xFF243241)
-                              : Colors.white.withOpacity(0.7),
+                              : Colors.white.withValues(alpha:0.7),
                           borderRadius: BorderRadius.circular(8),
                         ),
                         child: Text(
@@ -232,7 +228,7 @@ class _FactCardContent extends StatelessWidget {
                           decoration: BoxDecoration(
                             color: isDark
                                 ? const Color(0xFF243241)
-                                : Colors.white.withOpacity(0.7),
+                                : Colors.white.withValues(alpha: 0.7),
                             shape: BoxShape.circle,
                           ),
                           child: Icon(
@@ -281,7 +277,7 @@ class _FactCardContent extends StatelessWidget {
                           padding: const EdgeInsets.symmetric(
                               horizontal: 12, vertical: 6),
                           decoration: BoxDecoration(
-                            color: const Color(0xFF2F80ED).withOpacity(
+                            color: const Color(0xFF2F80ED).withValues(alpha:
                                 isDark ? 0.2 : 0.1),
                             borderRadius: BorderRadius.circular(10),
                           ),

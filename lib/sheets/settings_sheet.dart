@@ -12,7 +12,6 @@ void showSettingsSheet(BuildContext context) {
   final isDark = Theme.of(context).brightness == Brightness.dark;
 
   final sheetBg = isDark ? const Color(0xFF0F1720) : const Color(0xFFF8FBFF);
-  final cardBg = isDark ? const Color(0xFF18222D) : Colors.white;
   final fieldBg = isDark ? const Color(0xFF223040) : Colors.white;
   final primaryText = isDark ? Colors.white : Colors.black87;
   final secondaryText =

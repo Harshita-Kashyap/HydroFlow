@@ -1,4 +1,5 @@
 /// Calendar-day helpers. Everything works on the device's LOCAL calendar day.
+library;
 
 /// 'yyyy-MM-dd' for the local calendar day of [d]. Locale independent.
 String dayKey(DateTime d) {
