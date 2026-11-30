@@ -1,0 +1,1143 @@
+Run Result
+PS D:\Study\Projects\HydroFlow> flutter run -d windows
+Launching lib\main.dart on Windows in debug mode...
+CMake Error: The current CMakeCache.txt directory D:/Study/Projects/HydroFlow/build/windows/x64/CMakeCache.txt is different than the directory d:/Study/Coding/water_reminder_app/build/windows/x64 where CMakeCache.txt was created. This may result in binaries being created in the wrong place. If you are not sure, reedit the CMakeCache.txt
+CMake Error: The source "D:/Study/Projects/HydroFlow/windows/CMakeLists.txt" does not match the source "D:/Study/Coding/water_reminder_app/windows/CMakeLists.txt" used to generate cache.  Re-run cmake with a different source directory.
+Building Windows application...                                    136ms
+Error: Unable to generate build files
+PS D:\Study\Projects\HydroFlow> 
+---------------
+
+Analyse Result
+PS D:\Study\Projects\HydroFlow> flutter analyze
+Analyzing HydroFlow...                                                  
+
+   info - Dangling library doc comment - lib\domain\day_utils.dart:1:1 - dangling_library_doc_comments
+   info - Angle brackets will be interpreted as HTML - lib\providers\medicine_provider.dart:39:20 - unintended_html_in_doc_comment
+   info - Use the null-aware marker '?' rather than a null check via an 'if' - lib\screens\onboarding\onboarding_pages.dart:35:11 - use_null_aware_elements
+   info - 'groupValue' is deprecated and shouldn't be used. Use a RadioGroup ancestor to manage group value instead. This feature was deprecated after v3.32.0-0.0.pre - lib\screens\reminder_settings_screen.dart:527:17 - deprecated_member_use
+   info - 'onChanged' is deprecated and shouldn't be used. Use RadioGroup to handle value change instead. This feature was deprecated after v3.32.0-0.0.pre - lib\screens\reminder_settings_screen.dart:528:17 - deprecated_member_use
+warning - The value of the local variable 'cardBg' isn't used - lib\sheets\settings_sheet.dart:15:9 - unused_local_variable
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\progress_card.dart:75:39 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\progress_card.dart:103:37 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\progress_card.dart:106:39 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\progress_card.dart:187:29 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\progress_card.dart:190:31 - deprecated_member_use
+warning - The value of the field '_slideAnim' isn't used - lib\widgets\water_fact_card.dart:18:26 - unused_field
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\water_fact_card.dart:147:41 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\water_fact_card.dart:164:38 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\water_fact_card.dart:165:49 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\water_fact_card.dart:182:58 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\water_fact_card.dart:211:46 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\water_fact_card.dart:235:48 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\water_fact_card.dart:284:60 - deprecated_member_use
+  error - The name 'MyApp' isn't a class - test\widget_test.dart:16:35 - creation_with_non_type
+
+20 issues found. (ran in 3.3s)
+
+-------------------
+
+Test Results
+  package:hive/src/box/box_base_impl.dart 159:14                     BoxBaseImpl.performCompactionIfNeeded
+  package:hive/src/box/box_impl.dart 95:11                           BoxImpl._writeFrames
+  ===== asynchronous gap ===========================
+  dart:async                                                         _CustomZone.registerBinaryCallback
+  package:hive/src/box/box_impl.dart 88:7                            BoxImpl._writeFrames
+  package:hive/src/box/box_impl.dart 67:12                           BoxImpl.putAll
+  package:hive/src/box/box_base_impl.dart 104:45                     BoxBaseImpl.put
+  package:water_reminder_app/providers/medicine_provider.dart 86:10  MedicineProvider._save
+  package:water_reminder_app/providers/medicine_provider.dart 112:5  MedicineProvider.add
+  test\providers\medicine_provider_test.dart 65:24                   main.<fn>.<fn>
+  ===== asynchronous gap ===========================
+  dart:async                                                         _CustomZone.registerUnaryCallback
+  test\providers\medicine_provider_test.dart 65:16                   main.<fn>.<fn>
+  
+  HiveError: Box has already been closed.
+  package:hive/src/box/box_base_impl.dart 76:7                       BoxBaseImpl.checkOpen
+  package:hive/src/box/box_base_impl.dart 146:5                      BoxBaseImpl.compact
+  package:hive/src/box/box_base_impl.dart 159:14                     BoxBaseImpl.performCompactionIfNeeded
+  package:hive/src/box/box_impl.dart 95:11                           BoxImpl._writeFrames
+  ===== asynchronous gap ===========================
+  dart:async                                                         _CustomZone.registerBinaryCallback
+  package:hive/src/box/box_impl.dart 88:7                            BoxImpl._writeFrames
+  package:hive/src/box/box_impl.dart 67:12                           BoxImpl.putAll
+  package:hive/src/box/box_base_impl.dart 104:45                     BoxBaseImpl.put
+  package:water_reminder_app/providers/medicine_provider.dart 84:10  MedicineProvider._save
+  package:water_reminder_app/providers/medicine_provider.dart 112:5  MedicineProvider.add
+  test\providers\medicine_provider_test.dart 65:24                   main.<fn>.<fn>
+  ===== asynchronous gap ===========================
+  dart:async                                                         _CustomZone.registerUnaryCallback
+  test\providers\medicine_provider_test.dart 65:16                   main.<fn>.<fn>
+  
+  HiveError: Box has already been closed.
+  package:hive/src/box/box_base_impl.dart 76:7                       BoxBaseImpl.checkOpen
+  package:hive/src/box/box_base_impl.dart 146:5                      BoxBaseImpl.compact
+  package:hive/src/box/box_base_impl.dart 159:14                     BoxBaseImpl.performCompactionIfNeeded
+  package:hive/src/box/box_impl.dart 95:11                           BoxImpl._writeFrames
+  ===== asynchronous gap ===========================
+  dart:async                                                         _CustomZone.registerBinaryCallback
+  package:hive/src/box/box_impl.dart 88:7                            BoxImpl._writeFrames
+  package:hive/src/box/box_impl.dart 67:12                           BoxImpl.putAll
+  package:hive/src/box/box_base_impl.dart 104:45                     BoxBaseImpl.put
+  package:water_reminder_app/providers/medicine_provider.dart 85:10  MedicineProvider._save
+  package:water_reminder_app/providers/medicine_provider.dart 112:5  MedicineProvider.add
+  test\providers\medicine_provider_test.dart 65:24                   main.<fn>.<fn>
+  ===== asynchronous gap ===========================
+  dart:async                                                         _CustomZone.registerUnaryCallback
+  test\providers\medicine_provider_test.dart 65:16                   main.<fn>.<fn>
+  
+  HiveError: Box has already been closed.
+  package:hive/src/box/box_base_impl.dart 76:7                       BoxBaseImpl.checkOpen
+  package:hive/src/box/box_base_impl.dart 146:5                      BoxBaseImpl.compact
+  package:hive/src/box/box_base_impl.dart 159:14                     BoxBaseImpl.performCompactionIfNeeded
+  package:hive/src/box/box_impl.dart 95:11                           BoxImpl._writeFrames
+  ===== asynchronous gap ===========================
+  dart:async                                                         _CustomZone.registerBinaryCallback
+  package:hive/src/box/box_impl.dart 88:7                            BoxImpl._writeFrames
+  package:hive/src/box/box_impl.dart 67:12                           BoxImpl.putAll
+  package:hive/src/box/box_base_impl.dart 104:45                     BoxBaseImpl.put
+  package:water_reminder_app/providers/medicine_provider.dart 86:10  MedicineProvider._save
+  package:water_reminder_app/providers/medicine_provider.dart 112:5  MedicineProvider.add
+  test\providers\medicine_provider_test.dart 65:24                   main.<fn>.<fn>
+  ===== asynchronous gap ===========================
+  dart:async                                                         _CustomZone.registerUnaryCallback
+  test\providers\medicine_provider_test.dart 65:16                   main.<fn>.<fn>
+  
+  HiveError: Box has already been closed.
+  package:hive/src/box/box_base_impl.dart 76:7                       BoxBaseImpl.checkOpen
+  package:hive/src/box/box_base_impl.dart 146:5                      BoxBaseImpl.compact
+  package:hive/src/box/box_base_impl.dart 159:14                     BoxBaseImpl.performCompactionIfNeeded
+  package:hive/src/box/box_impl.dart 95:11                           BoxImpl._writeFrames
+  ===== asynchronous gap ===========================
+  dart:async                                                         _CustomZone.registerBinaryCallback
+  package:hive/src/box/box_impl.dart 88:7                            BoxImpl._writeFrames
+  package:hive/src/box/box_impl.dart 67:12                           BoxImpl.putAll
+  package:hive/src/box/box_base_impl.dart 104:45                     BoxBaseImpl.put
+  package:water_reminder_app/providers/medicine_provider.dart 84:10  MedicineProvider._save
+  package:water_reminder_app/providers/medicine_provider.dart 112:5  MedicineProvider.add
+  test\providers\medicine_provider_test.dart 65:24                   main.<fn>.<fn>
+  ===== asynchronous gap ===========================
+  dart:async                                                         _CustomZone.registerUnaryCallback
+  test\providers\medicine_provider_test.dart 65:16                   main.<fn>.<fn>
+  
+  HiveError: Box has already been closed.
+  package:hive/src/box/box_base_impl.dart 76:7                       BoxBaseImpl.checkOpen
+  package:hive/src/box/box_base_impl.dart 146:5                      BoxBaseImpl.compact
+  package:hive/src/box/box_base_impl.dart 159:14                     BoxBaseImpl.performCompactionIfNeeded
+  package:hive/src/box/box_impl.dart 95:11                           BoxImpl._writeFrames
+  ===== asynchronous gap ===========================
+  dart:async                                                         _CustomZone.registerBinaryCallback
+  package:hive/src/box/box_impl.dart 88:7                            BoxImpl._writeFrames
+  package:hive/src/box/box_impl.dart 67:12                           BoxImpl.putAll
+  package:hive/src/box/box_base_impl.dart 104:45                     BoxBaseImpl.put
+  package:water_reminder_app/providers/medicine_provider.dart 85:10  MedicineProvider._save
+  package:water_reminder_app/providers/medicine_provider.dart 112:5  MedicineProvider.add
+  test\providers\medicine_provider_test.dart 65:24                   main.<fn>.<fn>
+  ===== asynchronous gap ===========================
+  dart:async                                                         _CustomZone.registerUnaryCallback
+  test\providers\medicine_provider_test.dart 65:16                   main.<fn>.<fn>
+  
+  HiveError: Box has already been closed.
+  package:hive/src/box/box_base_impl.dart 76:7                       BoxBaseImpl.checkOpen
+  package:hive/src/box/box_base_impl.dart 146:5                      BoxBaseImpl.compact
+  package:hive/src/box/box_base_impl.dart 159:14                     BoxBaseImpl.performCompactionIfNeeded
+  package:hive/src/box/box_impl.dart 95:11                           BoxImpl._writeFrames
+  ===== asynchronous gap ===========================
+  dart:async                                                         _CustomZone.registerBinaryCallback
+  package:hive/src/box/box_impl.dart 88:7                            BoxImpl._writeFrames
+  package:hive/src/box/box_impl.dart 67:12                           BoxImpl.putAll
+  package:hive/src/box/box_base_impl.dart 104:45                     BoxBaseImpl.put
+  package:water_reminder_app/providers/medicine_provider.dart 86:10  MedicineProvider._save
+  package:water_reminder_app/providers/medicine_provider.dart 112:5  MedicineProvider.add
+  test\providers\medicine_provider_test.dart 65:24                   main.<fn>.<fn>
+  ===== asynchronous gap ===========================
+  dart:async                                                         _CustomZone.registerUnaryCallback
+  test\providers\medicine_provider_test.dart 65:16                   main.<fn>.<fn>
+  
+  HiveError: Box has already been closed.
+  package:hive/src/box/box_base_impl.dart 76:7                       BoxBaseImpl.checkOpen
+  package:hive/src/box/box_base_impl.dart 146:5                      BoxBaseImpl.compact
+  package:hive/src/box/box_base_impl.dart 159:14                     BoxBaseImpl.performCompactionIfNeeded
+  package:hive/src/box/box_impl.dart 95:11                           BoxImpl._writeFrames
+  ===== asynchronous gap ===========================
+  dart:async                                                         _CustomZone.registerBinaryCallback
+  package:hive/src/box/box_impl.dart 88:7                            BoxImpl._writeFrames
+  package:hive/src/box/box_impl.dart 67:12                           BoxImpl.putAll
+  package:hive/src/box/box_base_impl.dart 104:45                     BoxBaseImpl.put
+  package:water_reminder_app/providers/medicine_provider.dart 84:10  MedicineProvider._save
+  package:water_reminder_app/providers/medicine_provider.dart 112:5  MedicineProvider.add
+  test\providers\medicine_provider_test.dart 65:24                   main.<fn>.<fn>
+  ===== asynchronous gap ===========================
+  dart:async                                                         _CustomZone.registerUnaryCallback
+  test\providers\medicine_provider_test.dart 65:16                   main.<fn>.<fn>
+  
+  HiveError: Box has already been closed.
+  package:hive/src/box/box_base_impl.dart 76:7                       BoxBaseImpl.checkOpen
+  package:hive/src/box/box_base_impl.dart 146:5                      BoxBaseImpl.compact
+  package:hive/src/box/box_base_impl.dart 159:14                     BoxBaseImpl.performCompactionIfNeeded
+  package:hive/src/box/box_impl.dart 95:11                           BoxImpl._writeFrames
+  ===== asynchronous gap ===========================
+  dart:async                                                         _CustomZone.registerBinaryCallback
+  package:hive/src/box/box_impl.dart 88:7                            BoxImpl._writeFrames
+  package:hive/src/box/box_impl.dart 67:12                           BoxImpl.putAll
+  package:hive/src/box/box_base_impl.dart 104:45                     BoxBaseImpl.put
+  package:water_reminder_app/providers/medicine_provider.dart 85:10  MedicineProvider._save
+  package:water_reminder_app/providers/medicine_provider.dart 112:5  MedicineProvider.add
+  test\providers\medicine_provider_test.dart 65:24                   main.<fn>.<fn>
+  ===== asynchronous gap ===========================
+  dart:async                                                         _CustomZone.registerUnaryCallback
+  test\providers\medicine_provider_test.dart 65:16                   main.<fn>.<fn>
+  
+  HiveError: Box has already been closed.
+  package:hive/src/box/box_base_impl.dart 76:7                       BoxBaseImpl.checkOpen
+  package:hive/src/box/box_base_impl.dart 146:5                      BoxBaseImpl.compact
+  package:hive/src/box/box_base_impl.dart 159:14                     BoxBaseImpl.performCompactionIfNeeded
+  package:hive/src/box/box_impl.dart 95:11                           BoxImpl._writeFrames
+  ===== asynchronous gap ===========================
+  dart:async                                                         _CustomZone.registerBinaryCallback
+  package:hive/src/box/box_impl.dart 88:7                            BoxImpl._writeFrames
+  package:hive/src/box/box_impl.dart 67:12                           BoxImpl.putAll
+  package:hive/src/box/box_base_impl.dart 104:45                     BoxBaseImpl.put
+  package:water_reminder_app/providers/medicine_provider.dart 86:10  MedicineProvider._save
+  package:water_reminder_app/providers/medicine_provider.dart 112:5  MedicineProvider.add
+  test\providers\medicine_provider_test.dart 65:24                   main.<fn>.<fn>
+  ===== asynchronous gap ===========================
+  dart:async                                                         _CustomZone.registerUnaryCallback
+  test\providers\medicine_provider_test.dart 65:16                   main.<fn>.<fn>
+  
+  HiveError: Box has already been closed.
+  package:hive/src/box/box_base_impl.dart 76:7                       BoxBaseImpl.checkOpen
+  package:hive/src/box/box_base_impl.dart 146:5                      BoxBaseImpl.compact
+  package:hive/src/box/box_base_impl.dart 159:14                     BoxBaseImpl.performCompactionIfNeeded
+  package:hive/src/box/box_impl.dart 95:11                           BoxImpl._writeFrames
+  ===== asynchronous gap ===========================
+  dart:async                                                         _CustomZone.registerBinaryCallback
+  package:hive/src/box/box_impl.dart 88:7                            BoxImpl._writeFrames
+  package:hive/src/box/box_impl.dart 67:12                           BoxImpl.putAll
+  package:hive/src/box/box_base_impl.dart 104:45                     BoxBaseImpl.put
+  package:water_reminder_app/providers/medicine_provider.dart 84:10  MedicineProvider._save
+  package:water_reminder_app/providers/medicine_provider.dart 112:5  MedicineProvider.add
+  test\providers\medicine_provider_test.dart 65:24                   main.<fn>.<fn>
+  ===== asynchronous gap ===========================
+  dart:async                                                         _CustomZone.registerUnaryCallback
+  test\providers\medicine_provider_test.dart 65:16                   main.<fn>.<fn>
+  
+  HiveError: Box has already been closed.
+  package:hive/src/box/box_base_impl.dart 76:7                       BoxBaseImpl.checkOpen
+  package:hive/src/box/box_base_impl.dart 146:5                      BoxBaseImpl.compact
+  package:hive/src/box/box_base_impl.dart 159:14                     BoxBaseImpl.performCompactionIfNeeded
+  package:hive/src/box/box_impl.dart 95:11                           BoxImpl._writeFrames
+  ===== asynchronous gap ===========================
+  dart:async                                                         _CustomZone.registerBinaryCallback
+  package:hive/src/box/box_impl.dart 88:7                            BoxImpl._writeFrames
+  package:hive/src/box/box_impl.dart 67:12                           BoxImpl.putAll
+  package:hive/src/box/box_base_impl.dart 104:45                     BoxBaseImpl.put
+  package:water_reminder_app/providers/medicine_provider.dart 85:10  MedicineProvider._save
+  package:water_reminder_app/providers/medicine_provider.dart 112:5  MedicineProvider.add
+  test\providers\medicine_provider_test.dart 65:24                   main.<fn>.<fn>
+  ===== asynchronous gap ===========================
+  dart:async                                                         _CustomZone.registerUnaryCallback
+  test\providers\medicine_provider_test.dart 65:16                   main.<fn>.<fn>
+  
+  HiveError: Box has already been closed.
+  package:hive/src/box/box_base_impl.dart 76:7                       BoxBaseImpl.checkOpen
+  package:hive/src/box/box_base_impl.dart 146:5                      BoxBaseImpl.compact
+  package:hive/src/box/box_base_impl.dart 159:14                     BoxBaseImpl.performCompactionIfNeeded
+  package:hive/src/box/box_impl.dart 95:11                           BoxImpl._writeFrames
+  ===== asynchronous gap ===========================
+  dart:async                                                         _CustomZone.registerBinaryCallback
+  package:hive/src/box/box_impl.dart 88:7                            BoxImpl._writeFrames
+  package:hive/src/box/box_impl.dart 67:12                           BoxImpl.putAll
+  package:hive/src/box/box_base_impl.dart 104:45                     BoxBaseImpl.put
+  package:water_reminder_app/providers/medicine_provider.dart 86:10  MedicineProvider._save
+  package:water_reminder_app/providers/medicine_provider.dart 112:5  MedicineProvider.add
+  test\providers\medicine_provider_test.dart 65:24                   main.<fn>.<fn>
+  ===== asynchronous gap ===========================
+  dart:async                                                         _CustomZone.registerUnaryCallback
+  test\providers\medicine_provider_test.dart 65:16                   main.<fn>.<fn>
+  
+  HiveError: Box has already been closed.
+  package:hive/src/box/box_base_impl.dart 76:7                       BoxBaseImpl.checkOpen
+  package:hive/src/box/box_base_impl.dart 146:5                      BoxBaseImpl.compact
+  package:hive/src/box/box_base_impl.dart 159:14                     BoxBaseImpl.performCompactionIfNeeded
+  package:hive/src/box/box_impl.dart 95:11                           BoxImpl._writeFrames
+  ===== asynchronous gap ===========================
+  dart:async                                                         _CustomZone.registerBinaryCallback
+  package:hive/src/box/box_impl.dart 88:7                            BoxImpl._writeFrames
+  package:hive/src/box/box_impl.dart 67:12                           BoxImpl.putAll
+  package:hive/src/box/box_base_impl.dart 104:45                     BoxBaseImpl.put
+  package:water_reminder_app/providers/medicine_provider.dart 84:10  MedicineProvider._save
+  package:water_reminder_app/providers/medicine_provider.dart 112:5  MedicineProvider.add
+  test\providers\medicine_provider_test.dart 65:24                   main.<fn>.<fn>
+  ===== asynchronous gap ===========================
+  dart:async                                                         _CustomZone.registerUnaryCallback
+  test\providers\medicine_provider_test.dart 65:16                   main.<fn>.<fn>
+  
+  HiveError: Box has already been closed.
+  package:hive/src/box/box_base_impl.dart 76:7                       BoxBaseImpl.checkOpen
+  package:hive/src/box/box_base_impl.dart 146:5                      BoxBaseImpl.compact
+  package:hive/src/box/box_base_impl.dart 159:14                     BoxBaseImpl.performCompactionIfNeeded
+  package:hive/src/box/box_impl.dart 95:11                           BoxImpl._writeFrames
+  ===== asynchronous gap ===========================
+  dart:async                                                         _CustomZone.registerBinaryCallback
+  package:hive/src/box/box_impl.dart 88:7                            BoxImpl._writeFrames
+  package:hive/src/box/box_impl.dart 67:12                           BoxImpl.putAll
+  package:hive/src/box/box_base_impl.dart 104:45                     BoxBaseImpl.put
+  package:water_reminder_app/providers/medicine_provider.dart 85:10  MedicineProvider._save
+  package:water_reminder_app/providers/medicine_provider.dart 112:5  MedicineProvider.add
+  test\providers\medicine_provider_test.dart 65:24                   main.<fn>.<fn>
+  ===== asynchronous gap ===========================
+  dart:async                                                         _CustomZone.registerUnaryCallback
+  test\providers\medicine_provider_test.dart 65:16                   main.<fn>.<fn>
+  
+  HiveError: Box has already been closed.
+  package:hive/src/box/box_base_impl.dart 76:7                       BoxBaseImpl.checkOpen
+  package:hive/src/box/box_base_impl.dart 146:5                      BoxBaseImpl.compact
+  package:hive/src/box/box_base_impl.dart 159:14                     BoxBaseImpl.performCompactionIfNeeded
+  package:hive/src/box/box_impl.dart 95:11                           BoxImpl._writeFrames
+  ===== asynchronous gap ===========================
+  dart:async                                                         _CustomZone.registerBinaryCallback
+  package:hive/src/box/box_impl.dart 88:7                            BoxImpl._writeFrames
+  package:hive/src/box/box_impl.dart 67:12                           BoxImpl.putAll
+  package:hive/src/box/box_base_impl.dart 104:45                     BoxBaseImpl.put
+  package:water_reminder_app/providers/medicine_provider.dart 86:10  MedicineProvider._save
+  package:water_reminder_app/providers/medicine_provider.dart 112:5  MedicineProvider.add
+  test\providers\medicine_provider_test.dart 65:24                   main.<fn>.<fn>
+  ===== asynchronous gap ===========================
+  dart:async                                                         _CustomZone.registerUnaryCallback
+  test\providers\medicine_provider_test.dart 65:16                   main.<fn>.<fn>
+  
+  HiveError: Box has already been closed.
+  package:hive/src/box/box_base_impl.dart 76:7                       BoxBaseImpl.checkOpen
+  package:hive/src/box/box_base_impl.dart 146:5                      BoxBaseImpl.compact
+  package:hive/src/box/box_base_impl.dart 159:14                     BoxBaseImpl.performCompactionIfNeeded
+  package:hive/src/box/box_impl.dart 95:11                           BoxImpl._writeFrames
+  ===== asynchronous gap ===========================
+  dart:async                                                         _CustomZone.registerBinaryCallback
+  package:hive/src/box/box_impl.dart 88:7                            BoxImpl._writeFrames
+  package:hive/src/box/box_impl.dart 67:12                           BoxImpl.putAll
+  package:hive/src/box/box_base_impl.dart 104:45                     BoxBaseImpl.put
+  package:water_reminder_app/providers/medicine_provider.dart 84:10  MedicineProvider._save
+  package:water_reminder_app/providers/medicine_provider.dart 112:5  MedicineProvider.add
+  test\providers\medicine_provider_test.dart 65:24                   main.<fn>.<fn>
+  ===== asynchronous gap ===========================
+  dart:async                                                         _CustomZone.registerUnaryCallback
+  test\providers\medicine_provider_test.dart 65:16                   main.<fn>.<fn>
+  
+  HiveError: Box has already been closed.
+  package:hive/src/box/box_base_impl.dart 76:7                       BoxBaseImpl.checkOpen
+  package:hive/src/box/box_base_impl.dart 146:5                      BoxBaseImpl.compact
+  package:hive/src/box/box_base_impl.dart 159:14                     BoxBaseImpl.performCompactionIfNeeded
+  package:hive/src/box/box_impl.dart 95:11                           BoxImpl._writeFrames
+  ===== asynchronous gap ===========================
+  dart:async                                                         _CustomZone.registerBinaryCallback
+  package:hive/src/box/box_impl.dart 88:7                            BoxImpl._writeFrames
+  package:hive/src/box/box_impl.dart 67:12                           BoxImpl.putAll
+  package:hive/src/box/box_base_impl.dart 104:45                     BoxBaseImpl.put
+  package:water_reminder_app/providers/medicine_provider.dart 85:10  MedicineProvider._save
+  package:water_reminder_app/providers/medicine_provider.dart 112:5  MedicineProvider.add
+  test\providers\medicine_provider_test.dart 65:24                   main.<fn>.<fn>
+  ===== asynchronous gap ===========================
+  dart:async                                                         _CustomZone.registerUnaryCallback
+  test\providers\medicine_provider_test.dart 65:16                   main.<fn>.<fn>
+  
+  HiveError: Box has already been closed.
+  package:hive/src/box/box_base_impl.dart 76:7                       BoxBaseImpl.checkOpen
+  package:hive/src/box/box_base_impl.dart 146:5                      BoxBaseImpl.compact
+  package:hive/src/box/box_base_impl.dart 159:14                     BoxBaseImpl.performCompactionIfNeeded
+  package:hive/src/box/box_impl.dart 95:11                           BoxImpl._writeFrames
+  ===== asynchronous gap ===========================
+  dart:async                                                         _CustomZone.registerBinaryCallback
+  package:hive/src/box/box_impl.dart 88:7                            BoxImpl._writeFrames
+  package:hive/src/box/box_impl.dart 67:12                           BoxImpl.putAll
+  package:hive/src/box/box_base_impl.dart 104:45                     BoxBaseImpl.put
+  package:water_reminder_app/providers/medicine_provider.dart 86:10  MedicineProvider._save
+  package:water_reminder_app/providers/medicine_provider.dart 112:5  MedicineProvider.add
+  test\providers\medicine_provider_test.dart 65:24                   main.<fn>.<fn>
+  ===== asynchronous gap ===========================
+  dart:async                                                         _CustomZone.registerUnaryCallback
+  test\providers\medicine_provider_test.dart 65:16                   main.<fn>.<fn>
+  
+  HiveError: Box has already been closed.
+  package:hive/src/box/box_base_impl.dart 76:7                       BoxBaseImpl.checkOpen
+  package:hive/src/box/box_base_impl.dart 146:5                      BoxBaseImpl.compact
+  package:hive/src/box/box_base_impl.dart 159:14                     BoxBaseImpl.performCompactionIfNeeded
+  package:hive/src/box/box_impl.dart 95:11                           BoxImpl._writeFrames
+  ===== asynchronous gap ===========================
+  dart:async                                                         _CustomZone.registerBinaryCallback
+  package:hive/src/box/box_impl.dart 88:7                            BoxImpl._writeFrames
+  package:hive/src/box/box_impl.dart 67:12                           BoxImpl.putAll
+  package:hive/src/box/box_base_impl.dart 104:45                     BoxBaseImpl.put
+  package:water_reminder_app/providers/medicine_provider.dart 84:10  MedicineProvider._save
+  package:water_reminder_app/providers/medicine_provider.dart 112:5  MedicineProvider.add
+  test\providers\medicine_provider_test.dart 65:24                   main.<fn>.<fn>
+  ===== asynchronous gap ===========================
+  dart:async                                                         _CustomZone.registerUnaryCallback
+  test\providers\medicine_provider_test.dart 65:16                   main.<fn>.<fn>
+  
+  HiveError: Box has already been closed.
+  package:hive/src/box/box_base_impl.dart 76:7                       BoxBaseImpl.checkOpen
+  package:hive/src/box/box_base_impl.dart 146:5                      BoxBaseImpl.compact
+  package:hive/src/box/box_base_impl.dart 159:14                     BoxBaseImpl.performCompactionIfNeeded
+  package:hive/src/box/box_impl.dart 95:11                           BoxImpl._writeFrames
+  ===== asynchronous gap ===========================
+  dart:async                                                         _CustomZone.registerBinaryCallback
+  package:hive/src/box/box_impl.dart 88:7                            BoxImpl._writeFrames
+  package:hive/src/box/box_impl.dart 67:12                           BoxImpl.putAll
+  package:hive/src/box/box_base_impl.dart 104:45                     BoxBaseImpl.put
+  package:water_reminder_app/providers/medicine_provider.dart 85:10  MedicineProvider._save
+  package:water_reminder_app/providers/medicine_provider.dart 112:5  MedicineProvider.add
+  test\providers\medicine_provider_test.dart 65:24                   main.<fn>.<fn>
+  ===== asynchronous gap ===========================
+  dart:async                                                         _CustomZone.registerUnaryCallback
+  test\providers\medicine_provider_test.dart 65:16                   main.<fn>.<fn>
+  
+  HiveError: Box has already been closed.
+  package:hive/src/box/box_base_impl.dart 76:7                       BoxBaseImpl.checkOpen
+  package:hive/src/box/box_base_impl.dart 146:5                      BoxBaseImpl.compact
+  package:hive/src/box/box_base_impl.dart 159:14                     BoxBaseImpl.performCompactionIfNeeded
+  package:hive/src/box/box_impl.dart 95:11                           BoxImpl._writeFrames
+  ===== asynchronous gap ===========================
+  dart:async                                                         _CustomZone.registerBinaryCallback
+  package:hive/src/box/box_impl.dart 88:7                            BoxImpl._writeFrames
+  package:hive/src/box/box_impl.dart 67:12                           BoxImpl.putAll
+  package:hive/src/box/box_base_impl.dart 104:45                     BoxBaseImpl.put
+  package:water_reminder_app/providers/medicine_provider.dart 86:10  MedicineProvider._save
+  package:water_reminder_app/providers/medicine_provider.dart 112:5  MedicineProvider.add
+  test\providers\medicine_provider_test.dart 65:24                   main.<fn>.<fn>
+  ===== asynchronous gap ===========================
+  dart:async                                                         _CustomZone.registerUnaryCallback
+  test\providers\medicine_provider_test.dart 65:16                   main.<fn>.<fn>
+  
+  HiveError: Box has already been closed.
+  package:hive/src/box/box_base_impl.dart 76:7                       BoxBaseImpl.checkOpen
+  package:hive/src/box/box_base_impl.dart 146:5                      BoxBaseImpl.compact
+  package:hive/src/box/box_base_impl.dart 159:14                     BoxBaseImpl.performCompactionIfNeeded
+  package:hive/src/box/box_impl.dart 95:11                           BoxImpl._writeFrames
+  ===== asynchronous gap ===========================
+  dart:async                                                         _CustomZone.registerBinaryCallback
+  package:hive/src/box/box_impl.dart 88:7                            BoxImpl._writeFrames
+  package:hive/src/box/box_impl.dart 67:12                           BoxImpl.putAll
+  package:hive/src/box/box_base_impl.dart 104:45                     BoxBaseImpl.put
+  package:water_reminder_app/providers/medicine_provider.dart 84:10  MedicineProvider._save
+  package:water_reminder_app/providers/medicine_provider.dart 112:5  MedicineProvider.add
+  test\providers\medicine_provider_test.dart 65:24                   main.<fn>.<fn>
+  ===== asynchronous gap ===========================
+  dart:async                                                         _CustomZone.registerUnaryCallback
+  test\providers\medicine_provider_test.dart 65:16                   main.<fn>.<fn>
+  
+  HiveError: Box has already been closed.
+  package:hive/src/box/box_base_impl.dart 76:7                       BoxBaseImpl.checkOpen
+  package:hive/src/box/box_base_impl.dart 146:5                      BoxBaseImpl.compact
+  package:hive/src/box/box_base_impl.dart 159:14                     BoxBaseImpl.performCompactionIfNeeded
+  package:hive/src/box/box_impl.dart 95:11                           BoxImpl._writeFrames
+  ===== asynchronous gap ===========================
+  dart:async                                                         _CustomZone.registerBinaryCallback
+  package:hive/src/box/box_impl.dart 88:7                            BoxImpl._writeFrames
+  package:hive/src/box/box_impl.dart 67:12                           BoxImpl.putAll
+  package:hive/src/box/box_base_impl.dart 104:45                     BoxBaseImpl.put
+  package:water_reminder_app/providers/medicine_provider.dart 85:10  MedicineProvider._save
+  package:water_reminder_app/providers/medicine_provider.dart 112:5  MedicineProvider.add
+  test\providers\medicine_provider_test.dart 65:24                   main.<fn>.<fn>
+  ===== asynchronous gap ===========================
+  dart:async                                                         _CustomZone.registerUnaryCallback
+  test\providers\medicine_provider_test.dart 65:16                   main.<fn>.<fn>
+  
+  HiveError: Box has already been closed.
+  package:hive/src/box/box_base_impl.dart 76:7                       BoxBaseImpl.checkOpen
+  package:hive/src/box/box_base_impl.dart 146:5                      BoxBaseImpl.compact
+  package:hive/src/box/box_base_impl.dart 159:14                     BoxBaseImpl.performCompactionIfNeeded
+  package:hive/src/box/box_impl.dart 95:11                           BoxImpl._writeFrames
+  ===== asynchronous gap ===========================
+  dart:async                                                         _CustomZone.registerBinaryCallback
+  package:hive/src/box/box_impl.dart 88:7                            BoxImpl._writeFrames
+  package:hive/src/box/box_impl.dart 67:12                           BoxImpl.putAll
+  package:hive/src/box/box_base_impl.dart 104:45                     BoxBaseImpl.put
+  package:water_reminder_app/providers/medicine_provider.dart 86:10  MedicineProvider._save
+  package:water_reminder_app/providers/medicine_provider.dart 112:5  MedicineProvider.add
+  test\providers\medicine_provider_test.dart 65:24                   main.<fn>.<fn>
+  ===== asynchronous gap ===========================
+  dart:async                                                         _CustomZone.registerUnaryCallback
+  test\providers\medicine_provider_test.dart 65:16                   main.<fn>.<fn>
+  
+  HiveError: Box has already been closed.
+  package:hive/src/box/box_base_impl.dart 76:7                       BoxBaseImpl.checkOpen
+  package:hive/src/box/box_base_impl.dart 146:5                      BoxBaseImpl.compact
+  package:hive/src/box/box_base_impl.dart 159:14                     BoxBaseImpl.performCompactionIfNeeded
+  package:hive/src/box/box_impl.dart 95:11                           BoxImpl._writeFrames
+  ===== asynchronous gap ===========================
+  dart:async                                                         _CustomZone.registerBinaryCallback
+  package:hive/src/box/box_impl.dart 88:7                            BoxImpl._writeFrames
+  package:hive/src/box/box_impl.dart 67:12                           BoxImpl.putAll
+  package:hive/src/box/box_base_impl.dart 104:45                     BoxBaseImpl.put
+  package:water_reminder_app/providers/medicine_provider.dart 84:10  MedicineProvider._save
+  package:water_reminder_app/providers/medicine_provider.dart 112:5  MedicineProvider.add
+  test\providers\medicine_provider_test.dart 65:24                   main.<fn>.<fn>
+  ===== asynchronous gap ===========================
+  dart:async                                                         _CustomZone.registerUnaryCallback
+  test\providers\medicine_provider_test.dart 65:16                   main.<fn>.<fn>
+  
+  HiveError: Box has already been closed.
+  package:hive/src/box/box_base_impl.dart 76:7                       BoxBaseImpl.checkOpen
+  package:hive/src/box/box_base_impl.dart 146:5                      BoxBaseImpl.compact
+  package:hive/src/box/box_base_impl.dart 159:14                     BoxBaseImpl.performCompactionIfNeeded
+  package:hive/src/box/box_impl.dart 95:11                           BoxImpl._writeFrames
+  ===== asynchronous gap ===========================
+  dart:async                                                         _CustomZone.registerBinaryCallback
+  package:hive/src/box/box_impl.dart 88:7                            BoxImpl._writeFrames
+  package:hive/src/box/box_impl.dart 67:12                           BoxImpl.putAll
+  package:hive/src/box/box_base_impl.dart 104:45                     BoxBaseImpl.put
+  package:water_reminder_app/providers/medicine_provider.dart 85:10  MedicineProvider._save
+  package:water_reminder_app/providers/medicine_provider.dart 112:5  MedicineProvider.add
+  test\providers\medicine_provider_test.dart 65:24                   main.<fn>.<fn>
+  ===== asynchronous gap ===========================
+  dart:async                                                         _CustomZone.registerUnaryCallback
+  test\providers\medicine_provider_test.dart 65:16                   main.<fn>.<fn>
+  
+  HiveError: Box has already been closed.
+  package:hive/src/box/box_base_impl.dart 76:7                       BoxBaseImpl.checkOpen
+  package:hive/src/box/box_base_impl.dart 146:5                      BoxBaseImpl.compact
+  package:hive/src/box/box_base_impl.dart 159:14                     BoxBaseImpl.performCompactionIfNeeded
+  package:hive/src/box/box_impl.dart 95:11                           BoxImpl._writeFrames
+  ===== asynchronous gap ===========================
+  dart:async                                                         _CustomZone.registerBinaryCallback
+  package:hive/src/box/box_impl.dart 88:7                            BoxImpl._writeFrames
+  package:hive/src/box/box_impl.dart 67:12                           BoxImpl.putAll
+  package:hive/src/box/box_base_impl.dart 104:45                     BoxBaseImpl.put
+  package:water_reminder_app/providers/medicine_provider.dart 86:10  MedicineProvider._save
+  package:water_reminder_app/providers/medicine_provider.dart 112:5  MedicineProvider.add
+  test\providers\medicine_provider_test.dart 65:24                   main.<fn>.<fn>
+  ===== asynchronous gap ===========================
+  dart:async                                                         _CustomZone.registerUnaryCallback
+  test\providers\medicine_provider_test.dart 65:16                   main.<fn>.<fn>
+  
+  HiveError: Box has already been closed.
+  package:hive/src/box/box_base_impl.dart 76:7                       BoxBaseImpl.checkOpen
+  package:hive/src/box/box_base_impl.dart 146:5                      BoxBaseImpl.compact
+  package:hive/src/box/box_base_impl.dart 159:14                     BoxBaseImpl.performCompactionIfNeeded
+  package:hive/src/box/box_impl.dart 95:11                           BoxImpl._writeFrames
+  ===== asynchronous gap ===========================
+  dart:async                                                         _CustomZone.registerBinaryCallback
+  package:hive/src/box/box_impl.dart 88:7                            BoxImpl._writeFrames
+  package:hive/src/box/box_impl.dart 67:12                           BoxImpl.putAll
+  package:hive/src/box/box_base_impl.dart 104:45                     BoxBaseImpl.put
+  package:water_reminder_app/providers/medicine_provider.dart 84:10  MedicineProvider._save
+  package:water_reminder_app/providers/medicine_provider.dart 112:5  MedicineProvider.add
+  test\providers\medicine_provider_test.dart 65:24                   main.<fn>.<fn>
+  ===== asynchronous gap ===========================
+  dart:async                                                         _CustomZone.registerUnaryCallback
+  test\providers\medicine_provider_test.dart 65:16                   main.<fn>.<fn>
+  
+  HiveError: Box has already been closed.
+  package:hive/src/box/box_base_impl.dart 76:7                       BoxBaseImpl.checkOpen
+  package:hive/src/box/box_base_impl.dart 146:5                      BoxBaseImpl.compact
+  package:hive/src/box/box_base_impl.dart 159:14                     BoxBaseImpl.performCompactionIfNeeded
+  package:hive/src/box/box_impl.dart 95:11                           BoxImpl._writeFrames
+  ===== asynchronous gap ===========================
+  dart:async                                                         _CustomZone.registerBinaryCallback
+  package:hive/src/box/box_impl.dart 88:7                            BoxImpl._writeFrames
+  package:hive/src/box/box_impl.dart 67:12                           BoxImpl.putAll
+  package:hive/src/box/box_base_impl.dart 104:45                     BoxBaseImpl.put
+  package:water_reminder_app/providers/medicine_provider.dart 85:10  MedicineProvider._save
+  package:water_reminder_app/providers/medicine_provider.dart 112:5  MedicineProvider.add
+  test\providers\medicine_provider_test.dart 65:24                   main.<fn>.<fn>
+  ===== asynchronous gap ===========================
+  dart:async                                                         _CustomZone.registerUnaryCallback
+  test\providers\medicine_provider_test.dart 65:16                   main.<fn>.<fn>
+  
+  HiveError: Box has already been closed.
+  package:hive/src/box/box_base_impl.dart 76:7                       BoxBaseImpl.checkOpen
+  package:hive/src/box/box_base_impl.dart 146:5                      BoxBaseImpl.compact
+  package:hive/src/box/box_base_impl.dart 159:14                     BoxBaseImpl.performCompactionIfNeeded
+  package:hive/src/box/box_impl.dart 95:11                           BoxImpl._writeFrames
+  ===== asynchronous gap ===========================
+  dart:async                                                         _CustomZone.registerBinaryCallback
+  package:hive/src/box/box_impl.dart 88:7                            BoxImpl._writeFrames
+  package:hive/src/box/box_impl.dart 67:12                           BoxImpl.putAll
+  package:hive/src/box/box_base_impl.dart 104:45                     BoxBaseImpl.put
+  package:water_reminder_app/providers/medicine_provider.dart 86:10  MedicineProvider._save
+  package:water_reminder_app/providers/medicine_provider.dart 112:5  MedicineProvider.add
+  test\providers\medicine_provider_test.dart 65:24                   main.<fn>.<fn>
+  ===== asynchronous gap ===========================
+  dart:async                                                         _CustomZone.registerUnaryCallback
+  test\providers\medicine_provider_test.dart 65:16                   main.<fn>.<fn>
+  
+  HiveError: Box has already been closed.
+  package:hive/src/box/box_base_impl.dart 76:7                       BoxBaseImpl.checkOpen
+  package:hive/src/box/box_base_impl.dart 146:5                      BoxBaseImpl.compact
+  package:hive/src/box/box_base_impl.dart 159:14                     BoxBaseImpl.performCompactionIfNeeded
+  package:hive/src/box/box_impl.dart 95:11                           BoxImpl._writeFrames
+  ===== asynchronous gap ===========================
+  dart:async                                                         _CustomZone.registerBinaryCallback
+  package:hive/src/box/box_impl.dart 88:7                            BoxImpl._writeFrames
+  package:hive/src/box/box_impl.dart 67:12                           BoxImpl.putAll
+  package:hive/src/box/box_base_impl.dart 104:45                     BoxBaseImpl.put
+  package:water_reminder_app/providers/medicine_provider.dart 84:10  MedicineProvider._save
+  package:water_reminder_app/providers/medicine_provider.dart 112:5  MedicineProvider.add
+  test\providers\medicine_provider_test.dart 65:24                   main.<fn>.<fn>
+  ===== asynchronous gap ===========================
+  dart:async                                                         _CustomZone.registerUnaryCallback
+  test\providers\medicine_provider_test.dart 65:16                   main.<fn>.<fn>
+  
+  HiveError: Box has already been closed.
+  package:hive/src/box/box_base_impl.dart 76:7                       BoxBaseImpl.checkOpen
+  package:hive/src/box/box_base_impl.dart 146:5                      BoxBaseImpl.compact
+  package:hive/src/box/box_base_impl.dart 159:14                     BoxBaseImpl.performCompactionIfNeeded
+  package:hive/src/box/box_impl.dart 95:11                           BoxImpl._writeFrames
+  ===== asynchronous gap ===========================
+  dart:async                                                         _CustomZone.registerBinaryCallback
+  package:hive/src/box/box_impl.dart 88:7                            BoxImpl._writeFrames
+  package:hive/src/box/box_impl.dart 67:12                           BoxImpl.putAll
+  package:hive/src/box/box_base_impl.dart 104:45                     BoxBaseImpl.put
+  package:water_reminder_app/providers/medicine_provider.dart 85:10  MedicineProvider._save
+  package:water_reminder_app/providers/medicine_provider.dart 112:5  MedicineProvider.add
+  test\providers\medicine_provider_test.dart 65:24                   main.<fn>.<fn>
+  ===== asynchronous gap ===========================
+  dart:async                                                         _CustomZone.registerUnaryCallback
+  test\providers\medicine_provider_test.dart 65:16                   main.<fn>.<fn>
+  
+  HiveError: Box has already been closed.
+  package:hive/src/box/box_base_impl.dart 76:7                       BoxBaseImpl.checkOpen
+  package:hive/src/box/box_base_impl.dart 146:5                      BoxBaseImpl.compact
+  package:hive/src/box/box_base_impl.dart 159:14                     BoxBaseImpl.performCompactionIfNeeded
+  package:hive/src/box/box_impl.dart 95:11                           BoxImpl._writeFrames
+  ===== asynchronous gap ===========================
+  dart:async                                                         _CustomZone.registerBinaryCallback
+  package:hive/src/box/box_impl.dart 88:7                            BoxImpl._writeFrames
+  package:hive/src/box/box_impl.dart 67:12                           BoxImpl.putAll
+  package:hive/src/box/box_base_impl.dart 104:45                     BoxBaseImpl.put
+  package:water_reminder_app/providers/medicine_provider.dart 86:10  MedicineProvider._save
+  package:water_reminder_app/providers/medicine_provider.dart 112:5  MedicineProvider.add
+  test\providers\medicine_provider_test.dart 65:24                   main.<fn>.<fn>
+  ===== asynchronous gap ===========================
+  dart:async                                                         _CustomZone.registerUnaryCallback
+  test\providers\medicine_provider_test.dart 65:16                   main.<fn>.<fn>
+  
+  HiveError: Box has already been closed.
+  package:hive/src/box/box_base_impl.dart 76:7                       BoxBaseImpl.checkOpen
+  package:hive/src/box/box_base_impl.dart 146:5                      BoxBaseImpl.compact
+  package:hive/src/box/box_base_impl.dart 159:14                     BoxBaseImpl.performCompactionIfNeeded
+  package:hive/src/box/box_impl.dart 95:11                           BoxImpl._writeFrames
+  ===== asynchronous gap ===========================
+  dart:async                                                         _CustomZone.registerBinaryCallback
+  package:hive/src/box/box_impl.dart 88:7                            BoxImpl._writeFrames
+  package:hive/src/box/box_impl.dart 67:12                           BoxImpl.putAll
+  package:hive/src/box/box_base_impl.dart 104:45                     BoxBaseImpl.put
+  package:water_reminder_app/providers/medicine_provider.dart 84:10  MedicineProvider._save
+  package:water_reminder_app/providers/medicine_provider.dart 112:5  MedicineProvider.add
+  test\providers\medicine_provider_test.dart 65:24                   main.<fn>.<fn>
+  ===== asynchronous gap ===========================
+  dart:async                                                         _CustomZone.registerUnaryCallback
+  test\providers\medicine_provider_test.dart 65:16                   main.<fn>.<fn>
+  
+  HiveError: Box has already been closed.
+  package:hive/src/box/box_base_impl.dart 76:7                       BoxBaseImpl.checkOpen
+  package:hive/src/box/box_base_impl.dart 146:5                      BoxBaseImpl.compact
+  package:hive/src/box/box_base_impl.dart 159:14                     BoxBaseImpl.performCompactionIfNeeded
+  package:hive/src/box/box_impl.dart 95:11                           BoxImpl._writeFrames
+  ===== asynchronous gap ===========================
+  dart:async                                                         _CustomZone.registerBinaryCallback
+  package:hive/src/box/box_impl.dart 88:7                            BoxImpl._writeFrames
+  package:hive/src/box/box_impl.dart 67:12                           BoxImpl.putAll
+  package:hive/src/box/box_base_impl.dart 104:45                     BoxBaseImpl.put
+  package:water_reminder_app/providers/medicine_provider.dart 85:10  MedicineProvider._save
+  package:water_reminder_app/providers/medicine_provider.dart 112:5  MedicineProvider.add
+  test\providers\medicine_provider_test.dart 65:24                   main.<fn>.<fn>
+  ===== asynchronous gap ===========================
+  dart:async                                                         _CustomZone.registerUnaryCallback
+  test\providers\medicine_provider_test.dart 65:16                   main.<fn>.<fn>
+  
+  HiveError: Box has already been closed.
+  package:hive/src/box/box_base_impl.dart 76:7                       BoxBaseImpl.checkOpen
+  package:hive/src/box/box_base_impl.dart 146:5                      BoxBaseImpl.compact
+  package:hive/src/box/box_base_impl.dart 159:14                     BoxBaseImpl.performCompactionIfNeeded
+  package:hive/src/box/box_impl.dart 95:11                           BoxImpl._writeFrames
+  ===== asynchronous gap ===========================
+  dart:async                                                         _CustomZone.registerBinaryCallback
+  package:hive/src/box/box_impl.dart 88:7                            BoxImpl._writeFrames
+  package:hive/src/box/box_impl.dart 67:12                           BoxImpl.putAll
+  package:hive/src/box/box_base_impl.dart 104:45                     BoxBaseImpl.put
+  package:water_reminder_app/providers/medicine_provider.dart 86:10  MedicineProvider._save
+  package:water_reminder_app/providers/medicine_provider.dart 112:5  MedicineProvider.add
+  test\providers\medicine_provider_test.dart 65:24                   main.<fn>.<fn>
+  ===== asynchronous gap ===========================
+  dart:async                                                         _CustomZone.registerUnaryCallback
+  test\providers\medicine_provider_test.dart 65:16                   main.<fn>.<fn>
+  
+  HiveError: Box has already been closed.
+  package:hive/src/box/box_base_impl.dart 76:7                       BoxBaseImpl.checkOpen
+  package:hive/src/box/box_base_impl.dart 146:5                      BoxBaseImpl.compact
+  package:hive/src/box/box_base_impl.dart 159:14                     BoxBaseImpl.performCompactionIfNeeded
+  package:hive/src/box/box_impl.dart 95:11                           BoxImpl._writeFrames
+  ===== asynchronous gap ===========================
+  dart:async                                                         _CustomZone.registerBinaryCallback
+  package:hive/src/box/box_impl.dart 88:7                            BoxImpl._writeFrames
+  package:hive/src/box/box_impl.dart 67:12                           BoxImpl.putAll
+  package:hive/src/box/box_base_impl.dart 104:45                     BoxBaseImpl.put
+  package:water_reminder_app/providers/medicine_provider.dart 84:10  MedicineProvider._save
+  package:water_reminder_app/providers/medicine_provider.dart 112:5  MedicineProvider.add
+  test\providers\medicine_provider_test.dart 65:24                   main.<fn>.<fn>
+  ===== asynchronous gap ===========================
+  dart:async                                                         _CustomZone.registerUnaryCallback
+  test\providers\medicine_provider_test.dart 65:16                   main.<fn>.<fn>
+  
+  HiveError: Box has already been closed.
+  package:hive/src/box/box_base_impl.dart 76:7                       BoxBaseImpl.checkOpen
+  package:hive/src/box/box_base_impl.dart 146:5                      BoxBaseImpl.compact
+  package:hive/src/box/box_base_impl.dart 159:14                     BoxBaseImpl.performCompactionIfNeeded
+  package:hive/src/box/box_impl.dart 95:11                           BoxImpl._writeFrames
+  ===== asynchronous gap ===========================
+  dart:async                                                         _CustomZone.registerBinaryCallback
+  package:hive/src/box/box_impl.dart 88:7                            BoxImpl._writeFrames
+  package:hive/src/box/box_impl.dart 67:12                           BoxImpl.putAll
+  package:hive/src/box/box_base_impl.dart 104:45                     BoxBaseImpl.put
+  package:water_reminder_app/providers/medicine_provider.dart 85:10  MedicineProvider._save
+  package:water_reminder_app/providers/medicine_provider.dart 112:5  MedicineProvider.add
+  test\providers\medicine_provider_test.dart 65:24                   main.<fn>.<fn>
+  ===== asynchronous gap ===========================
+  dart:async                                                         _CustomZone.registerUnaryCallback
+  test\providers\medicine_provider_test.dart 65:16                   main.<fn>.<fn>
+  
+  HiveError: Box has already been closed.
+  package:hive/src/box/box_base_impl.dart 76:7                       BoxBaseImpl.checkOpen
+  package:hive/src/box/box_base_impl.dart 146:5                      BoxBaseImpl.compact
+  package:hive/src/box/box_base_impl.dart 159:14                     BoxBaseImpl.performCompactionIfNeeded
+  package:hive/src/box/box_impl.dart 95:11                           BoxImpl._writeFrames
+  ===== asynchronous gap ===========================
+  dart:async                                                         _CustomZone.registerBinaryCallback
+  package:hive/src/box/box_impl.dart 88:7                            BoxImpl._writeFrames
+  package:hive/src/box/box_impl.dart 67:12                           BoxImpl.putAll
+  package:hive/src/box/box_base_impl.dart 104:45                     BoxBaseImpl.put
+  package:water_reminder_app/providers/medicine_provider.dart 86:10  MedicineProvider._save
+  package:water_reminder_app/providers/medicine_provider.dart 112:5  MedicineProvider.add
+  test\providers\medicine_provider_test.dart 65:24                   main.<fn>.<fn>
+  ===== asynchronous gap ===========================
+  dart:async                                                         _CustomZone.registerUnaryCallback
+  test\providers\medicine_provider_test.dart 65:16                   main.<fn>.<fn>
+  
+  HiveError: Box has already been closed.
+  package:hive/src/box/box_base_impl.dart 76:7                       BoxBaseImpl.checkOpen
+  package:hive/src/box/box_base_impl.dart 146:5                      BoxBaseImpl.compact
+  package:hive/src/box/box_base_impl.dart 159:14                     BoxBaseImpl.performCompactionIfNeeded
+  package:hive/src/box/box_impl.dart 95:11                           BoxImpl._writeFrames
+  ===== asynchronous gap ===========================
+  dart:async                                                         _CustomZone.registerBinaryCallback
+  package:hive/src/box/box_impl.dart 88:7                            BoxImpl._writeFrames
+  package:hive/src/box/box_impl.dart 67:12                           BoxImpl.putAll
+  package:hive/src/box/box_base_impl.dart 104:45                     BoxBaseImpl.put
+  package:water_reminder_app/providers/medicine_provider.dart 84:10  MedicineProvider._save
+  package:water_reminder_app/providers/medicine_provider.dart 112:5  MedicineProvider.add
+  test\providers\medicine_provider_test.dart 65:24                   main.<fn>.<fn>
+  ===== asynchronous gap ===========================
+  dart:async                                                         _CustomZone.registerUnaryCallback
+  test\providers\medicine_provider_test.dart 65:16                   main.<fn>.<fn>
+  
+  HiveError: Box has already been closed.
+  package:hive/src/box/box_base_impl.dart 76:7                       BoxBaseImpl.checkOpen
+  package:hive/src/box/box_base_impl.dart 146:5                      BoxBaseImpl.compact
+  package:hive/src/box/box_base_impl.dart 159:14                     BoxBaseImpl.performCompactionIfNeeded
+  package:hive/src/box/box_impl.dart 95:11                           BoxImpl._writeFrames
+  ===== asynchronous gap ===========================
+  dart:async                                                         _CustomZone.registerBinaryCallback
+  package:hive/src/box/box_impl.dart 88:7                            BoxImpl._writeFrames
+  package:hive/src/box/box_impl.dart 67:12                           BoxImpl.putAll
+  package:hive/src/box/box_base_impl.dart 104:45                     BoxBaseImpl.put
+  package:water_reminder_app/providers/medicine_provider.dart 85:10  MedicineProvider._save
+  package:water_reminder_app/providers/medicine_provider.dart 112:5  MedicineProvider.add
+  test\providers\medicine_provider_test.dart 65:24                   main.<fn>.<fn>
+  ===== asynchronous gap ===========================
+  dart:async                                                         _CustomZone.registerUnaryCallback
+  test\providers\medicine_provider_test.dart 65:16                   main.<fn>.<fn>
+  
+  HiveError: Box has already been closed.
+  package:hive/src/box/box_base_impl.dart 76:7                       BoxBaseImpl.checkOpen
+  package:hive/src/box/box_base_impl.dart 146:5                      BoxBaseImpl.compact
+  package:hive/src/box/box_base_impl.dart 159:14                     BoxBaseImpl.performCompactionIfNeeded
+  package:hive/src/box/box_impl.dart 95:11                           BoxImpl._writeFrames
+  ===== asynchronous gap ===========================
+  dart:async                                                         _CustomZone.registerBinaryCallback
+  package:hive/src/box/box_impl.dart 88:7                            BoxImpl._writeFrames
+  package:hive/src/box/box_impl.dart 67:12                           BoxImpl.putAll
+  package:hive/src/box/box_base_impl.dart 104:45                     BoxBaseImpl.put
+  package:water_reminder_app/providers/medicine_provider.dart 86:10  MedicineProvider._save
+  package:water_reminder_app/providers/medicine_provider.dart 112:5  MedicineProvider.add
+  test\providers\medicine_provider_test.dart 65:24                   main.<fn>.<fn>
+  ===== asynchronous gap ===========================
+  dart:async                                                         _CustomZone.registerUnaryCallback
+  test\providers\medicine_provider_test.dart 65:16                   main.<fn>.<fn>
+  
+  HiveError: Box has already been closed.
+  package:hive/src/box/box_base_impl.dart 76:7                       BoxBaseImpl.checkOpen
+  package:hive/src/box/box_base_impl.dart 146:5                      BoxBaseImpl.compact
+  package:hive/src/box/box_base_impl.dart 159:14                     BoxBaseImpl.performCompactionIfNeeded
+  package:hive/src/box/box_impl.dart 95:11                           BoxImpl._writeFrames
+  ===== asynchronous gap ===========================
+  dart:async                                                         _CustomZone.registerBinaryCallback
+  package:hive/src/box/box_impl.dart 88:7                            BoxImpl._writeFrames
+  package:hive/src/box/box_impl.dart 67:12                           BoxImpl.putAll
+  package:hive/src/box/box_base_impl.dart 104:45                     BoxBaseImpl.put
+  package:water_reminder_app/providers/medicine_provider.dart 84:10  MedicineProvider._save
+  package:water_reminder_app/providers/medicine_provider.dart 112:5  MedicineProvider.add
+  test\providers\medicine_provider_test.dart 65:24                   main.<fn>.<fn>
+  ===== asynchronous gap ===========================
+  dart:async                                                         _CustomZone.registerUnaryCallback
+  test\providers\medicine_provider_test.dart 65:16                   main.<fn>.<fn>
+  
+  HiveError: Box has already been closed.
+  package:hive/src/box/box_base_impl.dart 76:7                       BoxBaseImpl.checkOpen
+  package:hive/src/box/box_base_impl.dart 146:5                      BoxBaseImpl.compact
+  package:hive/src/box/box_base_impl.dart 159:14                     BoxBaseImpl.performCompactionIfNeeded
+  package:hive/src/box/box_impl.dart 95:11                           BoxImpl._writeFrames
+  ===== asynchronous gap ===========================
+  dart:async                                                         _CustomZone.registerBinaryCallback
+  package:hive/src/box/box_impl.dart 88:7                            BoxImpl._writeFrames
+  package:hive/src/box/box_impl.dart 67:12                           BoxImpl.putAll
+  package:hive/src/box/box_base_impl.dart 104:45                     BoxBaseImpl.put
+  package:water_reminder_app/providers/medicine_provider.dart 85:10  MedicineProvider._save
+  package:water_reminder_app/providers/medicine_provider.dart 112:5  MedicineProvider.add
+  test\providers\medicine_provider_test.dart 65:24                   main.<fn>.<fn>
+  ===== asynchronous gap ===========================
+  dart:async                                                         _CustomZone.registerUnaryCallback
+  test\providers\medicine_provider_test.dart 65:16                   main.<fn>.<fn>
+  
+  HiveError: Box has already been closed.
+  package:hive/src/box/box_base_impl.dart 76:7                       BoxBaseImpl.checkOpen
+  package:hive/src/box/box_base_impl.dart 146:5                      BoxBaseImpl.compact
+  package:hive/src/box/box_base_impl.dart 159:14                     BoxBaseImpl.performCompactionIfNeeded
+  package:hive/src/box/box_impl.dart 95:11                           BoxImpl._writeFrames
+  ===== asynchronous gap ===========================
+  dart:async                                                         _CustomZone.registerBinaryCallback
+  package:hive/src/box/box_impl.dart 88:7                            BoxImpl._writeFrames
+  package:hive/src/box/box_impl.dart 67:12                           BoxImpl.putAll
+  package:hive/src/box/box_base_impl.dart 104:45                     BoxBaseImpl.put
+  package:water_reminder_app/providers/medicine_provider.dart 86:10  MedicineProvider._save
+  package:water_reminder_app/providers/medicine_provider.dart 112:5  MedicineProvider.add
+  test\providers\medicine_provider_test.dart 65:24                   main.<fn>.<fn>
+  ===== asynchronous gap ===========================
+  dart:async                                                         _CustomZone.registerUnaryCallback
+  test\providers\medicine_provider_test.dart 65:16                   main.<fn>.<fn>
+  
+  HiveError: Box has already been closed.
+  package:hive/src/box/box_base_impl.dart 76:7                       BoxBaseImpl.checkOpen
+  package:hive/src/box/box_base_impl.dart 146:5                      BoxBaseImpl.compact
+  package:hive/src/box/box_base_impl.dart 159:14                     BoxBaseImpl.performCompactionIfNeeded
+  package:hive/src/box/box_impl.dart 95:11                           BoxImpl._writeFrames
+  ===== asynchronous gap ===========================
+  dart:async                                                         _CustomZone.registerBinaryCallback
+  package:hive/src/box/box_impl.dart 88:7                            BoxImpl._writeFrames
+  package:hive/src/box/box_impl.dart 67:12                           BoxImpl.putAll
+  package:hive/src/box/box_base_impl.dart 104:45                     BoxBaseImpl.put
+  package:water_reminder_app/providers/medicine_provider.dart 84:10  MedicineProvider._save
+  package:water_reminder_app/providers/medicine_provider.dart 112:5  MedicineProvider.add
+  test\providers\medicine_provider_test.dart 65:24                   main.<fn>.<fn>
+  ===== asynchronous gap ===========================
+  dart:async                                                         _CustomZone.registerUnaryCallback
+  test\providers\medicine_provider_test.dart 65:16                   main.<fn>.<fn>
+  
+  HiveError: Box has already been closed.
+  package:hive/src/box/box_base_impl.dart 76:7                       BoxBaseImpl.checkOpen
+  package:hive/src/box/box_base_impl.dart 146:5                      BoxBaseImpl.compact
+  package:hive/src/box/box_base_impl.dart 159:14                     BoxBaseImpl.performCompactionIfNeeded
+  package:hive/src/box/box_impl.dart 95:11                           BoxImpl._writeFrames
+  ===== asynchronous gap ===========================
+  dart:async                                                         _CustomZone.registerBinaryCallback
+  package:hive/src/box/box_impl.dart 88:7                            BoxImpl._writeFrames
+  package:hive/src/box/box_impl.dart 67:12                           BoxImpl.putAll
+  package:hive/src/box/box_base_impl.dart 104:45                     BoxBaseImpl.put
+  package:water_reminder_app/providers/medicine_provider.dart 85:10  MedicineProvider._save
+  package:water_reminder_app/providers/medicine_provider.dart 112:5  MedicineProvider.add
+  test\providers\medicine_provider_test.dart 65:24                   main.<fn>.<fn>
+  ===== asynchronous gap ===========================
+  dart:async                                                         _CustomZone.registerUnaryCallback
+  test\providers\medicine_provider_test.dart 65:16                   main.<fn>.<fn>
+  
+  HiveError: Box has already been closed.
+  package:hive/src/box/box_base_impl.dart 76:7                       BoxBaseImpl.checkOpen
+  package:hive/src/box/box_base_impl.dart 146:5                      BoxBaseImpl.compact
+  package:hive/src/box/box_base_impl.dart 159:14                     BoxBaseImpl.performCompactionIfNeeded
+  package:hive/src/box/box_impl.dart 95:11                           BoxImpl._writeFrames
+  ===== asynchronous gap ===========================
+  dart:async                                                         _CustomZone.registerBinaryCallback
+  package:hive/src/box/box_impl.dart 88:7                            BoxImpl._writeFrames
+  package:hive/src/box/box_impl.dart 67:12                           BoxImpl.putAll
+  package:hive/src/box/box_base_impl.dart 104:45                     BoxBaseImpl.put
+  package:water_reminder_app/providers/medicine_provider.dart 86:10  MedicineProvider._save
+  package:water_reminder_app/providers/medicine_provider.dart 112:5  MedicineProvider.add
+  test\providers\medicine_provider_test.dart 65:24                   main.<fn>.<fn>
+  ===== asynchronous gap ===========================
+  dart:async                                                         _CustomZone.registerUnaryCallback
+  test\providers\medicine_provider_test.dart 65:16                   main.<fn>.<fn>
+  
+  HiveError: Box has already been closed.
+  package:hive/src/box/box_base_impl.dart 76:7                       BoxBaseImpl.checkOpen
+  package:hive/src/box/box_base_impl.dart 146:5                      BoxBaseImpl.compact
+  package:hive/src/box/box_base_impl.dart 159:14                     BoxBaseImpl.performCompactionIfNeeded
+  package:hive/src/box/box_impl.dart 95:11                           BoxImpl._writeFrames
+  ===== asynchronous gap ===========================
+  dart:async                                                         _CustomZone.registerBinaryCallback
+  package:hive/src/box/box_impl.dart 88:7                            BoxImpl._writeFrames
+  package:hive/src/box/box_impl.dart 67:12                           BoxImpl.putAll
+  package:hive/src/box/box_base_impl.dart 104:45                     BoxBaseImpl.put
+  package:water_reminder_app/providers/medicine_provider.dart 84:10  MedicineProvider._save
+  package:water_reminder_app/providers/medicine_provider.dart 112:5  MedicineProvider.add
+  test\providers\medicine_provider_test.dart 65:24                   main.<fn>.<fn>
+  ===== asynchronous gap ===========================
+  dart:async                                                         _CustomZone.registerUnaryCallback
+  test\providers\medicine_provider_test.dart 65:16                   main.<fn>.<fn>
+  
+  HiveError: Box has already been closed.
+  package:hive/src/box/box_base_impl.dart 76:7                       BoxBaseImpl.checkOpen
+  package:hive/src/box/box_base_impl.dart 146:5                      BoxBaseImpl.compact
+  package:hive/src/box/box_base_impl.dart 159:14                     BoxBaseImpl.performCompactionIfNeeded
+  package:hive/src/box/box_impl.dart 95:11                           BoxImpl._writeFrames
+  ===== asynchronous gap ===========================
+  dart:async                                                         _CustomZone.registerBinaryCallback
+  package:hive/src/box/box_impl.dart 88:7                            BoxImpl._writeFrames
+  package:hive/src/box/box_impl.dart 67:12                           BoxImpl.putAll
+  package:hive/src/box/box_base_impl.dart 104:45                     BoxBaseImpl.put
+  package:water_reminder_app/providers/medicine_provider.dart 85:10  MedicineProvider._save
+  package:water_reminder_app/providers/medicine_provider.dart 112:5  MedicineProvider.add
+  test\providers\medicine_provider_test.dart 65:24                   main.<fn>.<fn>
+  ===== asynchronous gap ===========================
+  dart:async                                                         _CustomZone.registerUnaryCallback
+  test\providers\medicine_provider_test.dart 65:16                   main.<fn>.<fn>
+  
+  HiveError: Box has already been closed.
+  package:hive/src/box/box_base_impl.dart 76:7                       BoxBaseImpl.checkOpen
+  package:hive/src/box/box_base_impl.dart 146:5                      BoxBaseImpl.compact
+  package:hive/src/box/box_base_impl.dart 159:14                     BoxBaseImpl.performCompactionIfNeeded
+  package:hive/src/box/box_impl.dart 95:11                           BoxImpl._writeFrames
+  ===== asynchronous gap ===========================
+  dart:async                                                         _CustomZone.registerBinaryCallback
+  package:hive/src/box/box_impl.dart 88:7                            BoxImpl._writeFrames
+  package:hive/src/box/box_impl.dart 67:12                           BoxImpl.putAll
+  package:hive/src/box/box_base_impl.dart 104:45                     BoxBaseImpl.put
+  package:water_reminder_app/providers/medicine_provider.dart 86:10  MedicineProvider._save
+  package:water_reminder_app/providers/medicine_provider.dart 112:5  MedicineProvider.add
+  test\providers\medicine_provider_test.dart 65:24                   main.<fn>.<fn>
+  ===== asynchronous gap ===========================
+  dart:async                                                         _CustomZone.registerUnaryCallback
+  test\providers\medicine_provider_test.dart 65:16                   main.<fn>.<fn>
+  
+  HiveError: Box has already been closed.
+  package:hive/src/box/box_base_impl.dart 76:7                       BoxBaseImpl.checkOpen
+  package:hive/src/box/box_base_impl.dart 146:5                      BoxBaseImpl.compact
+  package:hive/src/box/box_base_impl.dart 159:14                     BoxBaseImpl.performCompactionIfNeeded
+  package:hive/src/box/box_impl.dart 95:11                           BoxImpl._writeFrames
+  ===== asynchronous gap ===========================
+  dart:async                                                         _CustomZone.registerBinaryCallback
+  package:hive/src/box/box_impl.dart 88:7                            BoxImpl._writeFrames
+  package:hive/src/box/box_impl.dart 67:12                           BoxImpl.putAll
+  package:hive/src/box/box_base_impl.dart 104:45                     BoxBaseImpl.put
+  package:water_reminder_app/providers/medicine_provider.dart 84:10  MedicineProvider._save
+  package:water_reminder_app/providers/medicine_provider.dart 112:5  MedicineProvider.add
+  test\providers\medicine_provider_test.dart 65:24                   main.<fn>.<fn>
+  ===== asynchronous gap ===========================
+  dart:async                                                         _CustomZone.registerUnaryCallback
+  test\providers\medicine_provider_test.dart 65:16                   main.<fn>.<fn>
+  
+  HiveError: Box has already been closed.
+  package:hive/src/box/box_base_impl.dart 76:7                       BoxBaseImpl.checkOpen
+  package:hive/src/box/box_base_impl.dart 146:5                      BoxBaseImpl.compact
+  package:hive/src/box/box_base_impl.dart 159:14                     BoxBaseImpl.performCompactionIfNeeded
+  package:hive/src/box/box_impl.dart 95:11                           BoxImpl._writeFrames
+  ===== asynchronous gap ===========================
+  dart:async                                                         _CustomZone.registerBinaryCallback
+  package:hive/src/box/box_impl.dart 88:7                            BoxImpl._writeFrames
+  package:hive/src/box/box_impl.dart 67:12                           BoxImpl.putAll
+  package:hive/src/box/box_base_impl.dart 104:45                     BoxBaseImpl.put
+  package:water_reminder_app/providers/medicine_provider.dart 85:10  MedicineProvider._save
+  package:water_reminder_app/providers/medicine_provider.dart 112:5  MedicineProvider.add
+  test\providers\medicine_provider_test.dart 65:24                   main.<fn>.<fn>
+  ===== asynchronous gap ===========================
+  dart:async                                                         _CustomZone.registerUnaryCallback
+  test\providers\medicine_provider_test.dart 65:16                   main.<fn>.<fn>
+  
+  HiveError: Box has already been closed.
+  package:hive/src/box/box_base_impl.dart 76:7                       BoxBaseImpl.checkOpen
+  package:hive/src/box/box_base_impl.dart 146:5                      BoxBaseImpl.compact
+  package:hive/src/box/box_base_impl.dart 159:14                     BoxBaseImpl.performCompactionIfNeeded
+  package:hive/src/box/box_impl.dart 95:11                           BoxImpl._writeFrames
+  ===== asynchronous gap ===========================
+  dart:async                                                         _CustomZone.registerBinaryCallback
+  package:hive/src/box/box_impl.dart 88:7                            BoxImpl._writeFrames
+  package:hive/src/box/box_impl.dart 67:12                           BoxImpl.putAll
+  package:hive/src/box/box_base_impl.dart 104:45                     BoxBaseImpl.put
+  package:water_reminder_app/providers/medicine_provider.dart 86:10  MedicineProvider._save
+  package:water_reminder_app/providers/medicine_provider.dart 112:5  MedicineProvider.add
+  test\providers\medicine_provider_test.dart 65:24                   main.<fn>.<fn>
+  ===== asynchronous gap ===========================
+  dart:async                                                         _CustomZone.registerUnaryCallback
+  test\providers\medicine_provider_test.dart 65:16                   main.<fn>.<fn>
+  
+00:04 +26 -1: D:/Study/Projects/HydroFlow/test/providers/medicine_provider_test.dart: adding stops at the maximum number of medicines [E]                                                                                                                                                                                                                                                                                               
+  HiveError: Box has already been closed.
+  package:hive/src/box/box_base_impl.dart 76:7                       BoxBaseImpl.checkOpen
+  package:hive/src/box/box_base_impl.dart 146:5                      BoxBaseImpl.compact
+  package:hive/src/box/box_base_impl.dart 159:14                     BoxBaseImpl.performCompactionIfNeeded
+  package:hive/src/box/box_impl.dart 95:11                           BoxImpl._writeFrames
+  ===== asynchronous gap ===========================
+  dart:async                                                         _CustomZone.registerBinaryCallback
+  package:hive/src/box/box_impl.dart 88:7                            BoxImpl._writeFrames
+  package:hive/src/box/box_impl.dart 67:12                           BoxImpl.putAll
+  package:hive/src/box/box_base_impl.dart 104:45                     BoxBaseImpl.put
+  package:water_reminder_app/providers/medicine_provider.dart 84:10  MedicineProvider._save
+  package:water_reminder_app/providers/medicine_provider.dart 112:5  MedicineProvider.add
+  test\providers\medicine_provider_test.dart 65:24                   main.<fn>.<fn>
+  ===== asynchronous gap ===========================
+  dart:async                                                         _CustomZone.registerUnaryCallback
+  test\providers\medicine_provider_test.dart 65:16                   main.<fn>.<fn>
+  
+  HiveError: Box has already been closed.
+  package:hive/src/box/box_base_impl.dart 76:7                       BoxBaseImpl.checkOpen
+  package:hive/src/box/box_base_impl.dart 146:5                      BoxBaseImpl.compact
+  package:hive/src/box/box_base_impl.dart 159:14                     BoxBaseImpl.performCompactionIfNeeded
+  package:hive/src/box/box_impl.dart 95:11                           BoxImpl._writeFrames
+  ===== asynchronous gap ===========================
+  dart:async                                                         _CustomZone.registerBinaryCallback
+  package:hive/src/box/box_impl.dart 88:7                            BoxImpl._writeFrames
+  package:hive/src/box/box_impl.dart 67:12                           BoxImpl.putAll
+  package:hive/src/box/box_base_impl.dart 104:45                     BoxBaseImpl.put
+  package:water_reminder_app/providers/medicine_provider.dart 85:10  MedicineProvider._save
+  package:water_reminder_app/providers/medicine_provider.dart 112:5  MedicineProvider.add
+  test\providers\medicine_provider_test.dart 65:24                   main.<fn>.<fn>
+  ===== asynchronous gap ===========================
+  dart:async                                                         _CustomZone.registerUnaryCallback
+  test\providers\medicine_provider_test.dart 65:16                   main.<fn>.<fn>
+  
+  HiveError: Box has already been closed.
+  package:hive/src/box/box_base_impl.dart 76:7                       BoxBaseImpl.checkOpen
+  package:hive/src/box/box_base_impl.dart 146:5                      BoxBaseImpl.compact
+  package:hive/src/box/box_base_impl.dart 159:14                     BoxBaseImpl.performCompactionIfNeeded
+  package:hive/src/box/box_impl.dart 95:11                           BoxImpl._writeFrames
+  ===== asynchronous gap ===========================
+  dart:async                                                         _CustomZone.registerBinaryCallback
+  package:hive/src/box/box_impl.dart 88:7                            BoxImpl._writeFrames
+  package:hive/src/box/box_impl.dart 67:12                           BoxImpl.putAll
+  package:hive/src/box/box_base_impl.dart 104:45                     BoxBaseImpl.put
+  package:water_reminder_app/providers/medicine_provider.dart 86:10  MedicineProvider._save
+  package:water_reminder_app/providers/medicine_provider.dart 112:5  MedicineProvider.add
+  test\providers\medicine_provider_test.dart 65:24                   main.<fn>.<fn>
+  ===== asynchronous gap ===========================
+  dart:async                                                         _CustomZone.registerUnaryCallback
+  test\providers\medicine_provider_test.dart 65:16                   main.<fn>.<fn>
+  
+  HiveError: Box has already been closed.
+  package:hive/src/box/box_base_impl.dart 76:7                       BoxBaseImpl.checkOpen
+  package:hive/src/box/box_base_impl.dart 146:5                      BoxBaseImpl.compact
+  package:hive/src/box/box_base_impl.dart 159:14                     BoxBaseImpl.performCompactionIfNeeded
+  package:hive/src/box/box_impl.dart 95:11                           BoxImpl._writeFrames
+  ===== asynchronous gap ===========================
+  dart:async                                                         _CustomZone.registerBinaryCallback
+  package:hive/src/box/box_impl.dart 88:7                            BoxImpl._writeFrames
+  package:hive/src/box/box_impl.dart 67:12                           BoxImpl.putAll
+  package:hive/src/box/box_base_impl.dart 104:45                     BoxBaseImpl.put
+  package:water_reminder_app/providers/medicine_provider.dart 84:10  MedicineProvider._save
+  package:water_reminder_app/providers/medicine_provider.dart 112:5  MedicineProvider.add
+  test\providers\medicine_provider_test.dart 65:24                   main.<fn>.<fn>
+  ===== asynchronous gap ===========================
+  dart:async                                                         _CustomZone.registerUnaryCallback
+  test\providers\medicine_provider_test.dart 65:16                   main.<fn>.<fn>
+  
+  HiveError: Box has already been closed.
+  package:hive/src/box/box_base_impl.dart 76:7                       BoxBaseImpl.checkOpen
+  package:hive/src/box/box_base_impl.dart 146:5                      BoxBaseImpl.compact
+  package:hive/src/box/box_base_impl.dart 159:14                     BoxBaseImpl.performCompactionIfNeeded
+  package:hive/src/box/box_impl.dart 95:11                           BoxImpl._writeFrames
+  ===== asynchronous gap ===========================
+  dart:async                                                         _CustomZone.registerBinaryCallback
+  package:hive/src/box/box_impl.dart 88:7                            BoxImpl._writeFrames
+  package:hive/src/box/box_impl.dart 67:12                           BoxImpl.putAll
+  package:hive/src/box/box_base_impl.dart 104:45                     BoxBaseImpl.put
+  package:water_reminder_app/providers/medicine_provider.dart 85:10  MedicineProvider._save
+  package:water_reminder_app/providers/medicine_provider.dart 112:5  MedicineProvider.add
+  test\providers\medicine_provider_test.dart 65:24                   main.<fn>.<fn>
+  ===== asynchronous gap ===========================
+  dart:async                                                         _CustomZone.registerUnaryCallback
+  test\providers\medicine_provider_test.dart 65:16                   main.<fn>.<fn>
+  
+  HiveError: Box has already been closed.
+  package:hive/src/box/box_base_impl.dart 76:7                       BoxBaseImpl.checkOpen
+  package:hive/src/box/box_base_impl.dart 146:5                      BoxBaseImpl.compact
+  package:hive/src/box/box_base_impl.dart 159:14                     BoxBaseImpl.performCompactionIfNeeded
+  package:hive/src/box/box_impl.dart 95:11                           BoxImpl._writeFrames
+  ===== asynchronous gap ===========================
+  dart:async                                                         _CustomZone.registerBinaryCallback
+  package:hive/src/box/box_impl.dart 88:7                            BoxImpl._writeFrames
+  package:hive/src/box/box_impl.dart 67:12                           BoxImpl.putAll
+  package:hive/src/box/box_base_impl.dart 104:45                     BoxBaseImpl.put
+  package:water_reminder_app/providers/medicine_provider.dart 86:10  MedicineProvider._save
+  package:water_reminder_app/providers/medicine_provider.dart 112:5  MedicineProvider.add
+  test\providers\medicine_provider_test.dart 65:24                   main.<fn>.<fn>
+  ===== asynchronous gap ===========================
+  dart:async                                                         _CustomZone.registerUnaryCallback
+  test\providers\medicine_provider_test.dart 65:16                   main.<fn>.<fn>
+  
+  HiveError: Box has already been closed.
+  package:hive/src/box/box_base_impl.dart 76:7                       BoxBaseImpl.checkOpen
+  package:hive/src/box/box_base_impl.dart 146:5                      BoxBaseImpl.compact
+  package:hive/src/box/box_base_impl.dart 159:14                     BoxBaseImpl.performCompactionIfNeeded
+  package:hive/src/box/box_impl.dart 95:11                           BoxImpl._writeFrames
+  ===== asynchronous gap ===========================
+  dart:async                                                         _CustomZone.registerBinaryCallback
+  package:hive/src/box/box_impl.dart 88:7                            BoxImpl._writeFrames
+  package:hive/src/box/box_impl.dart 67:12                           BoxImpl.putAll
+  package:hive/src/box/box_base_impl.dart 104:45                     BoxBaseImpl.put
+  package:water_reminder_app/providers/medicine_provider.dart 84:10  MedicineProvider._save
+  package:water_reminder_app/providers/medicine_provider.dart 112:5  MedicineProvider.add
+  test\providers\medicine_provider_test.dart 65:24                   main.<fn>.<fn>
+  ===== asynchronous gap ===========================
+  dart:async                                                         _CustomZone.registerUnaryCallback
+  test\providers\medicine_provider_test.dart 65:16                   main.<fn>.<fn>
+  
+  HiveError: Box has already been closed.
+  package:hive/src/box/box_base_impl.dart 76:7                       BoxBaseImpl.checkOpen
+  package:hive/src/box/box_base_impl.dart 146:5                      BoxBaseImpl.compact
+  package:hive/src/box/box_base_impl.dart 159:14                     BoxBaseImpl.performCompactionIfNeeded
+  package:hive/src/box/box_impl.dart 95:11                           BoxImpl._writeFrames
+  ===== asynchronous gap ===========================
+  dart:async                                                         _CustomZone.registerBinaryCallback
+  package:hive/src/box/box_impl.dart 88:7                            BoxImpl._writeFrames
+  package:hive/src/box/box_impl.dart 67:12                           BoxImpl.putAll
+  package:hive/src/box/box_base_impl.dart 104:45                     BoxBaseImpl.put
+  package:water_reminder_app/providers/medicine_provider.dart 85:10  MedicineProvider._save
+  package:water_reminder_app/providers/medicine_provider.dart 112:5  MedicineProvider.add
+  test\providers\medicine_provider_test.dart 65:24                   main.<fn>.<fn>
+  ===== asynchronous gap ===========================
+  dart:async                                                         _CustomZone.registerUnaryCallback
+  test\providers\medicine_provider_test.dart 65:16                   main.<fn>.<fn>
+  
+  HiveError: Box has already been closed.
+  package:hive/src/box/box_base_impl.dart 76:7                       BoxBaseImpl.checkOpen
+  package:hive/src/box/box_base_impl.dart 146:5                      BoxBaseImpl.compact
+  package:hive/src/box/box_base_impl.dart 159:14                     BoxBaseImpl.performCompactionIfNeeded
+  package:hive/src/box/box_impl.dart 95:11                           BoxImpl._writeFrames
+  ===== asynchronous gap ===========================
+  dart:async                                                         _CustomZone.registerBinaryCallback
+  package:hive/src/box/box_impl.dart 88:7                            BoxImpl._writeFrames
+  package:hive/src/box/box_impl.dart 67:12                           BoxImpl.putAll
+  package:hive/src/box/box_base_impl.dart 104:45                     BoxBaseImpl.put
+  package:water_reminder_app/providers/medicine_provider.dart 86:10  MedicineProvider._save
+  package:water_reminder_app/providers/medicine_provider.dart 112:5  MedicineProvider.add
+  test\providers\medicine_provider_test.dart 65:24                   main.<fn>.<fn>
+  ===== asynchronous gap ===========================
+  dart:async                                                         _CustomZone.registerUnaryCallback
+  test\providers\medicine_provider_test.dart 65:16                   main.<fn>.<fn>
+  
+
+To run this test again: D:\Flutter\flutter\bin\cache\dart-sdk\bin\dart.exe test D:/Study/Projects/HydroFlow/test/providers/medicine_provider_test.dart -p vm --plain-name "adding stops at the maximum number of medicines"
+00:08 +98 -1: D:/Study/Projects/HydroFlow/test/widgets/animated_widgets_test.dart: AnimatedCount ends on the formatted value                                                                                                                                                                                                                                                                                                            test/widget_test.dart:16:35: Error: Couldn't find constructor 'MyApp'.
+    await tester.pumpWidget(const MyApp());
+                                  ^^^^^
+00:09 +103 -2: loading D:/Study/Projects/HydroFlow/test/widget_test.dart [E]                                                                                                                                                                                                                                                                                                                                                            
+  Failed to load "D:/Study/Projects/HydroFlow/test/widget_test.dart":
+  Compilation failed for testPath=D:/Study/Projects/HydroFlow/test/widget_test.dart: test/widget_test.dart:16:35: Error: Couldn't find constructor 'MyApp'.
+      await tester.pumpWidget(const MyApp());
+                                    ^^^^^
+  .
+
+To run this test again: D:\Flutter\flutter\bin\cache\dart-sdk\bin\dart.exe test D:/Study/Projects/HydroFlow/test/widget_test.dart -p vm --plain-name "loading D:/Study/Projects/HydroFlow/test/widget_test.dart"
+00:09 +105 -2: Some tests failed.                                                                                                                                                                                                                                                                                                                                                                                                       
+PS D:\Study\Projects\HydroFlow> 
+
+-------------------------
